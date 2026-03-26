@@ -1,0 +1,12 @@
+Host sandbox.dn6vgf.csb
+  HostName dn6vgf-62534.csb.app
+  ProxyCommand /Users/dangtrungdung/.config/codesandbox/bin/websocat --binary wss://dn6vgf-62534.csb.app
+  User dangtrungdung1701
+  Compression yes
+  IdentitiesOnly true
+  IdentityFile /Users/dangtrungdung/.ssh/csb/csb_id_rsa_dn6vgf
+  UserKnownHostsFile /dev/null
+  StrictHostKeyChecking no
+  ServerAliveInterval 30
+  ServerAliveCountMax 120
+  ConnectionAttempts 30
